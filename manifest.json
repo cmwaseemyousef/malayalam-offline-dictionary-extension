@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Malayalam Offline Translator",
+  "version": "1.0.0",
+  "description": "100% offline English-to-Malayalam dictionary extension powered by the local Olam dataset.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
