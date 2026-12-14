@@ -12,6 +12,14 @@ A lightweight, **100% offline** Google Chrome Extension (Manifest V3) that trans
   - Malayalam definitions grouped by part of speech
   - A close (`×`) button, outside-click auto-close, and `Esc` key dismissal
 
+## Screenshots
+
+### Floating Translation Popup
+![Malayalam Offline Translator Popup Preview](screenshots/popup-preview.png)
+
+### Chrome Extension Menu
+![Chrome Extension Toolbar Menu](screenshots/extension-menu.png)
+
 ## Installation (Chrome Developer Mode)
 
 1. **Download or clone this repository**:
