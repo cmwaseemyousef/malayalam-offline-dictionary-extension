@@ -1,5 +1,9 @@
 # Malayalam Offline Dictionary Extension
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-0D9488.svg)](https://developer.chrome.com/docs/extensions/mv3/intro/)
+
 A lightweight, **100% offline** Google Chrome Extension (Manifest V3) that translates selected English words and phrases into Malayalam right on any webpage — with zero external API calls, zero tracking, and instant local lookup.
 
 ## Features
@@ -65,6 +69,18 @@ A lightweight, **100% offline** Google Chrome Extension (Manifest V3) that trans
 ```bash
 node build-dictionary.js
 ```
+
+## Roadmap / Future Enhancements
+
+- [ ] **Keyboard Shortcut**: Trigger translation directly with a customizable shortcut (e.g. `Alt+M`) without opening the context menu.
+- [ ] **Theme Switcher**: Optional light/dark/system-matched popup theme toggle.
+- [ ] **Offline Audio Pronunciation**: Local speech synthesis (`speechSynthesis`) for English word pronunciation without external requests.
+- [ ] **Toolbar Quick Search**: Click the extension icon to open a lightweight offline lookup box for typing words manually.
+- [ ] **Custom Personal Wordlist**: Optional local-only bookmarking of favorite words using `chrome.storage.local`.
+
+## Contributing
+
+Contributions are welcome! Whether you want to add missing Malayalam meanings, improve word stemming, or enhance the popup UI, please read [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 
 ## Credits & Acknowledgments
 
