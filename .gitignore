@@ -8,6 +8,10 @@ desktop.ini
 .vscode/
 .idea/
 
+# Environment & secrets
+.env
+.env.*
+
 # Logs & temporary files
 *.log
 npm-debug.log*

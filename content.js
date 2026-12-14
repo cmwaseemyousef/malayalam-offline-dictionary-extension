@@ -168,7 +168,9 @@
         if (pos) {
           const posBadge = document.createElement('div');
           posBadge.className = 'ml-tr-pos';
-          posBadge.textContent = POS_LABELS[pos] || pos;
+          posBadge.textContent = Object.prototype.hasOwnProperty.call(POS_LABELS, pos)
+            ? POS_LABELS[pos]
+            : pos;
           group.appendChild(posBadge);
         }
 
@@ -227,8 +229,15 @@
     };
   }
 
-  chrome.runtime.onMessage.addListener((message) => {
-    if (message && message.type === 'SHOW_TRANSLATION' && message.payload) {
+  chrome.runtime.onMessage.addListener((message, sender) => {
+    if (
+      sender &&
+      sender.id === chrome.runtime.id &&
+      message &&
+      message.type === 'SHOW_TRANSLATION' &&
+      message.payload &&
+      typeof message.payload === 'object'
+    ) {
       createPopup(message.payload);
     }
   });
